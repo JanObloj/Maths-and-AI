@@ -1,0 +1,17 @@
+{
+  "added": "2026-11-30T06:51:27Z",
+  "cat": "media",
+  "checked": true,
+  "date": "2026-11-28",
+  "keywords": [
+    "Riemann hypothesis",
+    "Number theory"
+  ],
+  "kind": "Radio report (3:30) and transcript",
+  "note": "A short radio report on the claimed AI-generated proof of the Riemann hypothesis, in which Oxford’s James Maynard says mathematicians are confident it is correct but no human yet properly understands it. Andrew Sutherland (MIT) and Max Lieblich (University of Washington) also comment; NPR discloses that Anthropic is a financial supporter.",
+  "oxford": true,
+  "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+  "topics": [],
+  "url": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
+  "who": "Geoff Brumfiel, NPR"
+}
