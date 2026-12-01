@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-01T06:54:29Z",
+  "cat": "institutional",
+  "checked": true,
+  "date": "2026-11-30",
+  "keywords": [
+    "Cryptography",
+    "Lattices"
+  ],
+  "kind": "Statement",
+  "note": "A group of 21 academic and industry cryptographers, several of whom saw Anthropic’s results on 16 November, concludes that the claimed quantum attack on some module-lattice problems is far from threatening the NIST standards ML-KEM and ML-DSA but may be refined. It recommends continuing the move to post-quantum cryptography, using hybrid schemes and building systems whose algorithms can be swapped quickly.",
+  "oxford": false,
+  "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+  "topics": [],
+  "url": "https://cirg.org/statements/1/",
+  "who": "Cryptography Incident Review Group (CIRG; 21 academic and industry cryptographers serving in a personal capacity)"
+}
