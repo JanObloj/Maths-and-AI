@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-02T06:38:46Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-01",
+  "keywords": [
+    "Cryptography",
+    "Lattices"
+  ],
+  "kind": "Analysis",
+  "note": "Explains why Anthropic's new lattice results, which speed up attacks on the hard problems behind post-quantum standards only for very large parameters and only with large-scale quantum computing, pose no immediate risk to encryption. It draws on Anthropic's own account and the Cryptography Incident Review Group's assessment.",
+  "oxford": false,
+  "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually",
+  "topics": [],
+  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "who": "MIT Technology Review (Amit Katwala)"
+}

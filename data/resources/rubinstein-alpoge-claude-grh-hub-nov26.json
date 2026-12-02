@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-02T06:38:46Z",
+  "cat": "voices",
+  "checked": true,
+  "date": "2026-11",
+  "keywords": [
+    "Riemann hypothesis",
+    "Generalized Riemann hypothesis",
+    "Lean",
+    "Formal verification"
+  ],
+  "kind": "Resource page",
+  "note": "An L-functions specialist's continually updated page collecting the announcement, the original and shortened Lean proofs, independent kernel checks and work-in-progress expository guides. It is a useful single place to follow how the claimed proof of the Riemann hypothesis and GRH for Dirichlet L-functions is being checked and explained.",
+  "oxford": false,
+  "title": "Alpöge/Claude proof of the Generalized Riemann Hypothesis",
+  "topics": [],
+  "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+  "who": "Michael Rubinstein (University of Waterloo)"
+}
