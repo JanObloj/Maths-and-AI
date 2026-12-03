@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-03T07:05:00Z",
+  "cat": "viewpoint",
+  "checked": true,
+  "date": "2026-12-01",
+  "keywords": [
+    "Cryptography",
+    "Lattices"
+  ],
+  "kind": "Expert blog post",
+  "note": "A cryptographer's question-and-answer reading of Anthropic's quantum algorithms for module lattices. The results are asymptotic and apply to power-of-two cyclotomic rings far larger than those in ML-KEM, ML-DSA and FN-DSA, so no immediate action is recommended.",
+  "oxford": false,
+  "title": "Answering your questions about Anthropic's lattice cryptography results",
+  "topics": [],
+  "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+  "who": "Keegan Ryan (Trail of Bits)"
+}
