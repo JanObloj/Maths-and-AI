@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-03T07:05:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-02",
+  "keywords": [
+    "Riemann hypothesis",
+    "Credit and authorship"
+  ],
+  "kind": "News",
+  "note": "Martin Bridson, president of the Clay Mathematics Institute, tells the BBC that no decision has been taken on the Riemann prize after Levent Alpöge's Claude-assisted proof, as the rules predate AI. James Maynard says he is excited but finds a proof no human yet fully understands slightly unsatisfying.",
+  "oxford": true,
+  "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+  "topics": [],
+  "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+  "who": "Joe Tidy (BBC News)"
+}

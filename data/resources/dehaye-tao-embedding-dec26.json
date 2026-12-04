@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-04T07:10:00Z",
+  "cat": "viewpoint",
+  "checked": true,
+  "date": "2026-12-03",
+  "keywords": [
+    "Credit and authorship",
+    "Mathematical culture"
+  ],
+  "kind": "Guest post",
+  "note": "A former number theorist now working on data protection argues that mathematicians, who increasingly think with AI tools, should ask AI providers for the embeddings and inferences derived from their conversations. He reports only a partial response to his own request to OpenAI and proposes an international citizen-science comparison of what OpenAI and Anthropic disclose.",
+  "oxford": false,
+  "title": "Who owns the embedding of your mathematics?",
+  "topics": [],
+  "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/",
+  "who": "Paul-Olivier Dehaye, PersonalData.IO (guest post on Terence Tao's blog)"
+}
