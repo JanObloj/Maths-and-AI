@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-04T17:35:00Z",
+  "cat": "institutional",
+  "checked": true,
+  "date": "2026-12-02",
+  "keywords": [
+    "Mathematics education",
+    "Mathematical culture"
+  ],
+  "kind": "Discussion paper",
+  "note": "A University of Cambridge discussion paper on AI in education proposing a foundations-first approach: supervisions as spaces for unassisted work, departments teaching critical use of AI, AI-resilient assessment in every Tripos, and free choice of frontier models with safeguards. Its postscript treats mathematics as the clearest case of machines producing a discipline's central output, argues that proof and understanding are coming apart, and asks whether mathematics, science and engineering may come to be valued as culture, like the humanities.",
+  "oxford": false,
+  "title": "Building Minds in the Age of Machines: AI in Education at the University of Cambridge",
+  "topics": [],
+  "url": "https://blendedlearning.cam.ac.uk/artificial-intelligence-and-education/generative-ai-and-education",
+  "who": "Bartomeu Monserrat and Bhaskar Vira (University of Cambridge)"
+}
