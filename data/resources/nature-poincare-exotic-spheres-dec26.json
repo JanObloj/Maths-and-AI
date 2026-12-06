@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-06T07:05:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-05",
+  "keywords": [
+    "Poincaré conjecture",
+    "Low-dimensional topology",
+    "Formal verification"
+  ],
+  "kind": "News (paywall)",
+  "note": "Nature reports OpenAI's claim, posted on 4 December as six manuscripts, that an unreleased model has disproved the smooth four-dimensional Poincaré conjecture by constructing infinitely many exotic four-spheres, distinguished from the standard sphere by Khovanov homology. The result is not yet independently verified: Paul Wedrich says topologists have only begun looking at the details, and one of two proposed constructions appears to have been checked in Lean. Ciprian Manolescu welcomes new ideas that build partly on his work, and Nature reports that Levent Alpöge at Anthropic obtained similar results but did not post them.",
+  "oxford": false,
+  "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+  "topics": [
+    "big-dump"
+  ],
+  "url": "https://www.nature.com/articles/d41586-026-03994-0",
+  "who": "Davide Castelvecchi (Nature news)"
+}
