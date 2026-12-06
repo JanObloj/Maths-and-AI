@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-06T07:05:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-02",
+  "keywords": [
+    "Riemann hypothesis",
+    "Formal verification",
+    "Mathematical culture"
+  ],
+  "kind": "Feature",
+  "note": "Feature on Levent Alpöge's Claude-assisted Riemann hypothesis proof in Lean, quoting Avigad, Sutherland, Margalit and Buzzard on what counts as a proof and whether it is yet understood. Notes the Clay Institute's prize criteria are not yet met and that Anthropic's Luke Sernau, working with Claude, shortened the Lean proof to about 113,000 lines.",
+  "oxford": false,
+  "title": "The Proof That Shook Mathematics",
+  "topics": [],
+  "url": "https://spectrum.ieee.org/riemann-ai-proof",
+  "who": "Benjamin Skuse (IEEE Spectrum)"
+}
