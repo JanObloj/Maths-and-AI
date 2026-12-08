@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-08T06:50:00Z",
+  "cat": "viewpoint",
+  "checked": true,
+  "date": "2026-12-01",
+  "keywords": [
+    "Riemann hypothesis",
+    "Mathematical culture"
+  ],
+  "kind": "Blog post",
+  "note": "Green argues that the Lean-verified proof of the Riemann hypothesis is not yet understood by any mathematician and may be one of a new class of 'unnatural proofs' that resist distillation into conceptual arguments. He warns that machine proofs are accumulating far faster than they can be understood, with real risks for younger researchers and for human understanding of the subject.",
+  "oxford": true,
+  "title": "Unnatural Maths",
+  "topics": [],
+  "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+  "who": "Ben Green (University of Oxford)"
+}
