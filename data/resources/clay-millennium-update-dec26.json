@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-08T06:50:00Z",
+  "cat": "institutional",
+  "checked": true,
+  "date": "2026-12-04",
+  "keywords": [
+    "Riemann hypothesis",
+    "Formal verification"
+  ],
+  "kind": "Statement",
+  "note": "The Institute calls Levent Alpöge's 20 November announcement of a formally verified proof of the Riemann hypothesis historically significant, and says the path to rigorous human understanding of it will be arduous. It maintains that the principles of its prize rules still hold, and announces no prize decision.",
+  "oxford": false,
+  "title": "Millennium Prize Problems Update",
+  "topics": [],
+  "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+  "who": "Clay Mathematics Institute"
+}

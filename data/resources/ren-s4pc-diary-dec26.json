@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-08T06:50:00Z",
+  "cat": "viewpoint",
+  "checked": true,
+  "date": "2026-12-05",
+  "keywords": [
+    "Poincaré conjecture",
+    "Low-dimensional topology",
+    "Formal verification"
+  ],
+  "kind": "Expert diary",
+  "note": "A specialist in Khovanov skein lasagna modules keeps a diary of his reading of OpenAI's claimed disproof of the smooth four-dimensional Poincaré conjecture. He reports that the Lean proof, which follows a monopole-based route, compiles and passes the comparator check, while the Khovanov argument remains unverified.",
+  "oxford": false,
+  "title": "OpenAI's disproof of S4PC via Khovanov skein lasagna modules (diary)",
+  "topics": [],
+  "url": "https://web.stanford.edu/~qren18/blog/s4pc/index.html",
+  "who": "Qiuyu Ren (Clay Research Fellow, Stanford)"
+}

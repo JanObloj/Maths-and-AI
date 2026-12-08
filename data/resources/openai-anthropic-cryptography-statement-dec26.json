@@ -1,0 +1,16 @@
+{
+  "added": "2026-12-08T06:50:00Z",
+  "cat": "announcements",
+  "checked": true,
+  "date": "2026-12-05",
+  "keywords": [
+    "Cryptography"
+  ],
+  "kind": "Company announcement",
+  "note": "The two labs say that testing of unreleased models separately uncovered mathematical weaknesses in some internet cryptography, not affecting NIST post-quantum standards and not an immediate public threat. They report telling the US government, withhold methods, and urge faster migration to post-quantum cryptography.",
+  "oxford": false,
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "topics": [],
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+  "who": "OpenAI and Anthropic"
+}

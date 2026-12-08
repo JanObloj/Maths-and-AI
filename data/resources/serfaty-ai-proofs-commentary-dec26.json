@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-08T06:50:00Z",
+  "cat": "viewpoint",
+  "checked": true,
+  "date": "2026-12-06",
+  "keywords": [
+    "Exposition",
+    "Kakeya",
+    "Operator algebras",
+    "Navier–Stokes",
+    "Number theory"
+  ],
+  "kind": "Expert commentaries",
+  "note": "Ten specialists, including Larry Guth, Dimitri Shlyakhtenko and François Charles, give considered readings of specific AI-generated proofs in their fields, from Kakeya and operator algebras to Navier–Stokes. In her own takeaways, Serfaty notes that the results vary in importance, originality and readability; more commentaries are planned.",
+  "oxford": false,
+  "title": "AI-generated proofs commentary",
+  "topics": [
+    "big-dump"
+  ],
+  "url": "https://serfatysylvia.github.io/AI-proofs-commentary/",
+  "who": "Sylvia Serfaty (NYU Courant), collecting ten experts"
+}
