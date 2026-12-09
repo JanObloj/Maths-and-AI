@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-09T06:44:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-08",
+  "keywords": [
+    "Riemann hypothesis",
+    "Number theory",
+    "Lean",
+    "Formal verification"
+  ],
+  "kind": "News",
+  "note": "Reports that mathematicians in an online collaboration are making sense of the Lean proof of the Riemann hypothesis by Levent Alpöge and Claude, after Luke Sernau cut it from 17 million lines to about 76,000. Experts quoted say it is comprehensible in human terms, but who contributed the key ideas remains unclear.",
+  "oxford": false,
+  "title": "No, the Riemann hypothesis proof is not 'alien math'",
+  "topics": [],
+  "url": "https://www.yahoo.com/news/science/articles/no-riemann-hypothesis-proof-not-170000628.html",
+  "who": "Joseph Howlett, Scientific American (syndicated on Yahoo News)"
+}
