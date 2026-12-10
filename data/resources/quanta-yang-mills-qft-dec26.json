@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-10T06:40:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-09",
+  "keywords": [
+    "Yang–Mills",
+    "Quantum field theory",
+    "Mathematical culture"
+  ],
+  "kind": "Feature",
+  "note": "Feature on the constructions of the quantum Yang–Mills field made this autumn with internal OpenAI and Anthropic models, neither of which settles the mass-gap part of the Millennium problem. It also covers the use of AI agents to turn OpenAI's Lean proof into a long English proof, and a project Martin Hairer started to make that English proof more readable for humans.",
+  "oxford": false,
+  "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+  "topics": [],
+  "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+  "who": "Charlie Wood (Quanta Magazine)"
+}
