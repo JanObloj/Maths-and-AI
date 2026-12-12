@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-12T06:00:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-11",
+  "keywords": [
+    "PhD training",
+    "Mathematical culture"
+  ],
+  "kind": "News",
+  "note": "Caltech's account of how its November Mathathon, originally to be funded by OpenAI and Anthropic, was reworked after an open letter by a Caltech graduate student and colleagues, so that teams studied already-solved problems. It says Terence Tao and Sergei Gukov helped broker talks between the two sides, after which SAIR joined as co-organiser.",
+  "oxford": false,
+  "title": "Rethinking How to Use AI Tools in Math",
+  "topics": [],
+  "url": "https://www.caltech.edu/about/news/rethinking-how-to-use-ai-tools-in-math",
+  "who": "Whitney Clavin (Caltech News)"
+}

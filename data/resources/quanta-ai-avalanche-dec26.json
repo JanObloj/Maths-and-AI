@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-12T06:00:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-11",
+  "keywords": [
+    "Abc conjecture",
+    "Mathematical culture"
+  ],
+  "kind": "Feature",
+  "note": "Quanta's report on a run of AI-linked results since 2 December, including a claimed abc-conjecture proof announced by Levent Alpöge on 7 December with formal statements but, at press time, no proofs released. It quotes Terence Tao, Max Lieblich and Kim Morrison on what the results mean for the field.",
+  "oxford": false,
+  "title": "The AI Avalanche Continues to Sweep Over Math",
+  "topics": [],
+  "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "who": "Konstantin Kakaes (Quanta Magazine)"
+}
