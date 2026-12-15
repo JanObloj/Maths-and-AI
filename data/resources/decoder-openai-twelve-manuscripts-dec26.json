@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-15T06:55:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-13",
+  "keywords": [
+    "Riemann hypothesis",
+    "Number theory"
+  ],
+  "kind": "News",
+  "note": "Reports OpenAI's release on 12 December of twelve mathematics manuscripts, including a proposed proof of an extended Riemann hypothesis of about 150 pages, and checks by Andrew Sutherland (MIT) that cover only the formal statements as written in Lean. Mathematician Abhishek Saha calls the proof very strange and notes that it relies on two other AI-generated papers; no independent human review is reported.",
+  "oxford": false,
+  "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+  "topics": [
+    "big-dump"
+  ],
+  "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+  "who": "The Decoder (Matthias Bastian)"
+}

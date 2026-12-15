@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-15T06:55:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-14",
+  "keywords": [
+    "Invariant subspace problem",
+    "Functional analysis",
+    "Lean"
+  ],
+  "kind": "News",
+  "note": "Reports Anthropic's paper of 2 December, credited to Claude, giving a counterexample to the invariant subspace problem on Hilbert space, with a Lean formalisation in Anthropic's public repository; no machine check confirms that the Lean statement matches the paper. It is not peer reviewed, and Terence Tao told Quanta he is still working through the proof.",
+  "oxford": false,
+  "title": "Anthropic says Claude has settled the invariant subspace problem",
+  "topics": [],
+  "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+  "who": "The Next Web (Ana Maria Constantin)"
+}
