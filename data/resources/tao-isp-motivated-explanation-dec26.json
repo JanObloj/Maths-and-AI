@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-16T22:50:00Z",
+  "cat": "viewpoint",
+  "checked": true,
+  "date": "2026-12-15",
+  "keywords": [
+    "Invariant subspace problem",
+    "Functional analysis",
+    "Understanding"
+  ],
+  "kind": "Blog post and arXiv paper",
+  "note": "Terence Tao announces a 35-page arXiv paper (arXiv:2612.21477) that explains the counterexample to the invariant subspace problem on Hilbert space found by an internal Claude model. The five-page original is dense and unmotivated; Tao reconstructs how the proof might have been discovered, including roads not taken, and argues that nilpotent matrices are the natural finite-dimensional starting point. He says he has followed the strategy but not yet every small step. He argues that with raw proofs now cheap to generate, motivated explanation becomes the more valuable contribution.",
+  "oxford": false,
+  "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+  "topics": [],
+  "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/",
+  "who": "Terence Tao (What's new)"
+}
