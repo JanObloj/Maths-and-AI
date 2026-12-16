@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-16T22:40:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-14",
+  "keywords": [
+    "abc conjecture",
+    "Riemann hypothesis",
+    "Number theory",
+    "Formal verification"
+  ],
+  "kind": "News (paywall)",
+  "note": "Nature reports OpenAI's 12 December manuscripts claiming the abc conjecture, an extended Riemann hypothesis and a strong form of Vojta's conjecture. Researchers are struck that the results seem interconnected and grow out of OpenAI's November work on tensor geometry in complexity theory; Ryan O'Donnell says the tools appear to turn questions about integers into easier ones about polynomials. The 15 December update adds that Andrew Sutherland (MIT) has independently checked 41 Lean proofs supplied by Levent Alpöge of Anthropic. Some results have been machine-checked; none is reported as assessed by human experts.",
+  "oxford": false,
+  "title": "'Alien genius': OpenAI's latest maths claims stun researchers",
+  "topics": [],
+  "url": "https://www.nature.com/articles/d41586-026-04079-8",
+  "who": "Davide Castelvecchi (Nature news)"
+}
