@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18T06:50:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-17",
+  "keywords": [
+    "Riemann hypothesis",
+    "Mathematical culture",
+    "Understanding",
+    "Formal verification"
+  ],
+  "kind": "Feature / Breakthrough of the Year",
+  "note": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year, prompted above all by Alpöge's 20 November Riemann hypothesis proof, delivered as 17 million lines of Lean that an ad hoc group of experts has cut to about 300,000; explaining it in human terms will take far longer. The piece traces the autumn from OpenAI's Navier–Stokes claim and 722-manuscript release, with three withdrawn within a day, to the refutation of the exponential time hypothesis, and quotes both excitement (Kogler) and anger (Buckmaster). Melanie Wood says the labs' biggest claims largely lack clear explanations, leaving mathematicians much work to understand them; Tao calls the new era 'math 2.0', in which proofs are abundant and the hard part is judging which matter.",
+  "oxford": false,
+  "title": "Science's 2026 Breakthrough of the Year: AI transforms math",
+  "topics": [
+    "big-dump"
+  ],
+  "url": "https://www.science.org/content/article/breakthrough-2026",
+  "who": "Science (AAAS)"
+}
