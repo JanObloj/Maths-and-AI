@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-21T07:00:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-20",
+  "keywords": [
+    "Birch and Swinnerton-Dyer",
+    "Number theory"
+  ],
+  "kind": "News",
+  "note": "Reports that OpenAI posted a nearly 1,000-page document and a Lean proof that it says resolve the Clay Millennium Prize version of the Birch and Swinnerton-Dyer conjecture, though not the full BSD formula. Andrew Sutherland (MIT) independently confirmed that the Lean proof checks. The article reports no outside review of the written argument.",
+  "oxford": false,
+  "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+  "topics": [],
+  "url": "https://www.yahoo.com/news/science/articles/openai-solves-million-dollar-math-143000078.html",
+  "who": "Scientific American (Joseph Howlett), via Yahoo"
+}
