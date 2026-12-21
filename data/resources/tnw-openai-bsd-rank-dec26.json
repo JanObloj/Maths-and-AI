@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-21T22:40:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-20",
+  "keywords": [
+    "Birch and Swinnerton-Dyer",
+    "Number theory"
+  ],
+  "kind": "News",
+  "note": "A careful account of OpenAI's 19 December claim: an unreleased model's roughly 900-page paper, three companion papers and Lean files asserting the rank part of Birch and Swinnerton-Dyer for every elliptic curve over the rationals. It stresses that the leading coefficient stays open, that OpenAI calls the manuscripts raw research data, and that the Clay Institute's rules require publication and about two years of scrutiny.",
+  "oxford": false,
+  "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+  "topics": [],
+  "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+  "who": "Ana Maria Constantin (The Next Web)"
+}

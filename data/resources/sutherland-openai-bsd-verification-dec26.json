@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-21T22:40:00Z",
+  "cat": "institutional",
+  "checked": true,
+  "date": "2026-12-20",
+  "keywords": [
+    "Birch and Swinnerton-Dyer",
+    "Number theory",
+    "Lean",
+    "Formal verification"
+  ],
+  "kind": "Verification record",
+  "note": "Andrew Sutherland (MIT) re-checks the Lean proofs in OpenAI's 19 December release on separate machines: all 48 checks pass across six challenges, including weak Birch and Swinnerton-Dyer over the rationals (rank equals order of vanishing), finiteness of Tate–Shafarevich groups, the full formula over function fields, and the Riemann hypothesis for elliptic curves. He notes that the checks cover the Lean statements, not the papers; that weak BSD leaves the leading coefficient open; and that the symmetric-power and other Riemann hypotheses in the papers are not covered.",
+  "oxford": false,
+  "title": "Verification of OpenAI's Birch and Swinnerton-Dyer Lean proofs",
+  "topics": [],
+  "url": "https://math.mit.edu/~drew/openai-bsd/",
+  "who": "Andrew Sutherland (MIT)"
+}

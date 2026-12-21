@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-21T22:40:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-08",
+  "keywords": [
+    "Mathematical culture",
+    "Understanding",
+    "Fermat's Last Theorem"
+  ],
+  "kind": "News (CNN, syndicated)",
+  "note": "CNN on how the year has shaken mathematics. Kevin Buzzard describes Anthropic formalising Fermat's Last Theorem in 11 days, work he had funding for five years to do, and says the Riemann proof is checked by Lean but not yet understood. Oxford's Alain Goriely calls the moment both a practical and an existential crisis about what mathematics is for. Experts expect the work to shift towards checking, explaining and curating AI proofs; Buzzard likens AI to a telescope that still needs humans to decide where to look.",
+  "oxford": true,
+  "title": "'An existential crisis': AI upended math and the effects could be far-reaching",
+  "topics": [],
+  "url": "https://keyt.com/news/national-world/cnn-other/2026/12/08/did-ai-kill-math-how-the-field-has-changed-forever/",
+  "who": "Katie Hunt (CNN)"
+}

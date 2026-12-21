@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-21T22:40:00Z",
+  "cat": "institutional",
+  "checked": true,
+  "date": "2026-12-15",
+  "keywords": [
+    "Beal conjecture",
+    "Fermat's Last Theorem",
+    "Number theory",
+    "Lean",
+    "Formal verification"
+  ],
+  "kind": "Verification record",
+  "note": "Andrew Sutherland (MIT) re-checks OpenAI's 15 December Lean proofs of Beal's conjecture and, as a short corollary, Fermat's Last Theorem: all 925 modules are accepted by independent kernels and both statements pass the comparator. He stresses that whether the Lean statements say what the papers claim is a separate question, and records OpenAI's own note that the Lean proof of Beal follows a different route from the paper.",
+  "oxford": false,
+  "title": "Verification of OpenAI's Beal conjecture Lean proof",
+  "topics": [],
+  "url": "https://math.mit.edu/~drew/beal/",
+  "who": "Andrew Sutherland (MIT)"
+}
