@@ -638,6 +638,7 @@ function safeUrl(u){ try{ const x=new URL(u); return (x.protocol==="https:"||x.p
 
 // ---------- links between the two views: which reading-room entries belong to which milestone ----------
 const MILESTONES = [...TL_DATA.milestones].sort((a,b)=>a.date.localeCompare(b.date));
+const LATEST_MS = MILESTONES[MILESTONES.length-1].id; // the page opens on the newest milestone
 const msById = Object.fromEntries(MILESTONES.map(m=>[m.id,m]));
 let TAGS = {}, BY_ENTRY = {};
 function computeTags(){
@@ -1131,7 +1132,7 @@ const TL = (()=>{
   $("#n-ms").textContent = MS.length+" milestones"; $("#sub-ms-n").textContent = MS.length;
   return {
     MS,
-    show(){ const first = !drawn; draw(first); if(cur<0) select("big-dump", false); requestAnimationFrame(()=>{ centre(cur,false); syncOverview(); }); },
+    show(){ const first = !drawn; draw(first); if(cur<0) select(LATEST_MS, false); requestAnimationFrame(()=>{ centre(cur,false); syncOverview(); }); },
     select, refresh(){ if(cur>=0) renderDetail(MS[cur]); },
     current(){ return MS[cur] ? MS[cur].id : null; }
   };
@@ -1320,7 +1321,7 @@ function renderStart(){
 function itemsChanged(){ computeTags(); render(); renderTopic(); updateStatus(); TL.refresh(); }
 (async()=>{
   const h0 = decodeURIComponent((location.hash||"").slice(1));
-  if(h0==="toolkit"||h0==="infrastructure") showView("infra"); else if(ROOM_HASHES.has(h0)) showView("room"); else { showView("story"); TL.select(msById[h0] ? h0 : "big-dump", false); }
+  if(h0==="toolkit"||h0==="infrastructure") showView("infra"); else if(ROOM_HASHES.has(h0)) showView("room"); else { showView("story"); TL.select(msById[h0] ? h0 : LATEST_MS, false); }
   track("view/"+(state.view==="room"?"reading-room":"storylines"), state.view==="room"?"Opened Reading room":"Opened Storylines");
   if(ROOM_HASHES.has(h0) && h0!=="reading-room") setTimeout(()=>{ const t=document.getElementById(h0); if(t) t.scrollIntoView(); }, 50);
   if(PUBLIC){
