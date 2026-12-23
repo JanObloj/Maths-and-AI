@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-23T09:20:00Z",
+  "cat": "news",
+  "checked": true,
+  "date": "2026-12-21",
+  "keywords": [
+    "Birch and Swinnerton-Dyer",
+    "Number theory",
+    "Arithmetic tensor geometry"
+  ],
+  "kind": "News / weekly dispatch",
+  "note": "Quanta's weekly dispatch on OpenAI's 19 December claim: an 896-page manuscript with about 2.1 million lines of Lean, whose formal proof Andrew Sutherland and others have checked, while experts have not yet had time to study the argument in detail. It explains the conjecture for a general reader and the surprise that the method, arithmetic tensor geometry, carries ideas from complexity theory into number theory. Samit Dasgupta (Duke) gives AI the lion's share of the credit for the technique and calls it theory-building at the highest level; Bartosz Naskręcki calls it the deepest discovery in number theory in many years.",
+  "oxford": false,
+  "title": "OpenAI claims another Millennium Prize Problem",
+  "topics": [],
+  "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+  "who": "Konstantin Kakaes (Quanta Magazine)"
+}
