@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-24T06:50:00Z",
+  "cat": "media",
+  "checked": true,
+  "date": "2026-12-23",
+  "keywords": [
+    "Mathematical culture"
+  ],
+  "kind": "Video",
+  "note": "Quanta's annual year-end video on breakthroughs in mathematics, with an essay by its producer covering AI results on Erdős problems, OpenAI's release of 722 papers, and the proof of the Riemann hypothesis announced by Levent Alpöge with Anthropic's Claude. Buder describes reactions across 30 interviews with mathematicians, from excitement to anxiety and, in some cases, grief.",
+  "oxford": false,
+  "title": "The Year Mathematics Changed Forever",
+  "topics": [
+    "big-dump"
+  ],
+  "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+  "who": "Emily Buder (Quanta Magazine)"
+}
